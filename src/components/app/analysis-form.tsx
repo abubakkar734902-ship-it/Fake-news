@@ -57,7 +57,7 @@ export function AnalysisForm({ onAnalysisResult, onLoading, onError, isLoading, 
           <Button
             type="submit"
             disabled={isLoading}
-            className="w-full sm:w-auto bg-accent text-accent-foreground hover:bg-accent/90"
+            className="w-full sm:w-auto"
             size="lg"
           >
             {isLoading ? (

@@ -18,16 +18,16 @@ export default function Home() {
   };
 
   return (
-    <div className="flex flex-col min-h-screen">
+    <div className="flex flex-col min-h-screen bg-background">
       <Header />
       <main className="flex-1 w-full max-w-4xl mx-auto px-4 py-8 sm:px-6 lg:px-8">
         <div className="space-y-12">
           <section className="text-center">
-            <h1 className="text-4xl font-bold tracking-tight text-foreground sm:text-5xl font-headline">
-              Uncover the Truth
+            <h1 className="text-4xl font-bold tracking-tight text-foreground sm:text-5xl lg:text-6xl font-headline">
+              AI-Powered Fact-Checking
             </h1>
-            <p className="mt-3 text-lg text-muted-foreground max-w-2xl mx-auto">
-              Submit a news article to our AI-powered fact-checker and get a detailed credibility analysis in seconds.
+            <p className="mt-4 text-lg text-muted-foreground max-w-3xl mx-auto">
+              In an era of misinformation, VeritasCheck provides the clarity you need. Paste any news article to instantly analyze its credibility, detect bias, and uncover the truth.
             </p>
           </section>
 
